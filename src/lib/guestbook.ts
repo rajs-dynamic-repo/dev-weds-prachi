@@ -1,6 +1,8 @@
 import { wedding } from '../content/wedding'
 import type { Wish } from './storage'
 
+//
+
 function endpoint() {
   return wedding.wishesUrl.trim()
 }
